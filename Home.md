@@ -12,4 +12,4 @@ Zaposlenici menze moći će definirati katalog svih dostupnih jela. Za svaki dan
 
 ![nuzne stavke menija](https://github.com/foivz/pi2024-zadace-mstarcevi213/assets/162261986/1941cb19-4018-4e84-b09d-19ff4fdded2e)
 
-
+Menzarica neće omogućiti individualno naručivanje stavki iz menija. Očekuje se da će Menzarica donijeti brojne dobrobiti, uključujući poboljšanje zadovoljstva korisnika, učinkovitiju upravu menze i smanjenja vremena čekanja narudžbi.
