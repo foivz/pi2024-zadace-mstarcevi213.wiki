@@ -28,6 +28,8 @@ https://elf.foi.hr/pluginfile.php/201855/mod_resource/content/11/Zadatak%20-%20S
 https://rjecnik.sjedi5.com/sto-je-i-sto-znaci/strana-rijec/a-la-kart/?cn-reloaded=1
 ***
 https://www.scvz.unizg.hr
+***
+https://www.mobis.hr/blog/savjeti/sto-nfc-mobitelu-i-kako-se-koristi-182/
 
 ## 1.5. Struktura dokumenta
 U ostatku dokumenta govorit ću nešto više o perspektivi samog proizvoda to jest Menzarice, funkcije koje Menzarica mora sadržavati, karakteristike korisnika aplikacije, ograničenja te pretpostavke i ovisnosti. Sve ovo dio je općenitog opisa proizvoda, a poslije tog dijela detaljno ću razraditi funkcionalne i nefunkcionalne zahtjeve te priložiti skice zaslona da bi korisnici i svi oni koji čitaju ovaj dokument dobili ideju kako će Menzarica približno izgledati.
@@ -40,5 +42,11 @@ Kao softversko rješenje, Menzarica je dio SCVZ jer su tamo već postojeći sust
 Glavne funkcije Menzarice su recenzija obroka, a-la-carte narudžbe, mogućnost praćenja statusa narudžbe, nagrađivanje korisnika, evidentiranje narudžbi za zaposlenike i izvještavanje zaposlenika. Za recenziju obroka korisnici će imati mogućnost recenziranja obroka nakon konzumacije na način da ocjene okus i količinu hrane te mogućnost pisanja opcionalnog komentara. A-la-carte narudžbe će omogućiti korisnicima naručivanje pojedinačnih jela putem aplikacije umjesto naručivanja na blagajni u menzi. Naravno kako bi mogućnost takvog naručivanja funkcionirala mora postojati mogućnost praćenja statusa narudžbe tako što piše približno vrijeme kad bi narudžba trebala biti spremna. Nadalje, korisnici će imati priliku biti nagrađeni na način da dobivaju određene bodove u slučaju kada su stvorili recenziju za neko jelo. Zaposlenicima će biti omogućen unos narudžbi na blagajni te generiranje nekakvog broja ili riječi kako bi mogli lako povezati narudžbu sa studentom. Naposlijetku Menzarica će omogućiti izvještavanje zaposlenika o brzini pripreme i o popularnosti jela.
 
 ## 2.3. Karakteristike korisnika
- 
+* Studenti - glavni korisnici sustava i imaju različite razine računalne pismenosti i iskustva s tehnologijom. Studenti se mogu razlikovati prema preferencijama hrane, učestalosti posjeta menzi i očekivanjima za aplikaciju. Što se tiče učestalosti korištenja Menzarice studenti će aplikaciju koristiti redovito, ovisno o njihovim potrebama za prehranom. Studenti će isključivo imati pristup funkcijama kao što su naručivanje obroka, recenziranje jela i praćenje statusa narudžbi.
+* Zaposlenici studentskog restorana - osoblje zaduženo za obradu narudžbi i upravljanje restoranom. Zaposlenici se mogu razlikovati prema poziciji primjerice blagajnica/blagajnik i kuhar/kuharica te po razinama pristupa sustavu. Blagajnici će imati pristup unosa narudžbi, dok će kuhari imati uvid u recenzije jela. Očekuje se da će zaposlenici sustav koristiti tijekom radnog vremena restorana. 
+* Administratori sustava - odgovorni za održavanje i administraciju Menzarice. Administratori mogu biti interni IT stručnjaci i programeri ili vanjski pružatelji usluga. Učestalost korištenja administatora ovisit će o kvaliteti same Menzarice odnosno o potrebi njezinih ažuriranja. Naravno administratori će imati potpune administratorske ovlasti za održavanje sustava, sigurnosne postavke i konfiguraciju korisnika.
+
+## 2.4. Ograničenja
+
+
 
