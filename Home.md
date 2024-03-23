@@ -20,13 +20,14 @@ Menzarica neće omogućiti individualno naručivanje stavki iz menija. Očekuje 
 * A-la-carte - Izbor jela prema jelovniku.
 
 ## 1.4. Reference
+
 https://elf.foi.hr/pluginfile.php/201855/mod_resource/content/11/Zadatak%20-%20SCVZ.pdf
 https://rjecnik.sjedi5.com/sto-je-i-sto-znaci/strana-rijec/a-la-kart/?cn-reloaded=1
 
 ## 1.5. Struktura dokumenta
-U ostatku dokumenta govorit ću nešto više o perspektivi samog proizvoda to jest Menzarice, funkcije koje Menzarica mora sadržavati, karakteristike korisnika te aplikacije, ograničenja te pretpostavke i ovisnosti. Sve ovo nabrojano je dio općenitog opisa proizvoda, a poslije tog dijela detaljno ću razraditi funkcionalne i nefunkcionalne zahtjeve te priložiti skice zaslona da bi korisnici i svi oni koji čitaju ovaj dokument dobili ideju kako će Menzarica približno izgledati.
+U ostatku dokumenta govorit ću nešto više o perspektivi samog proizvoda to jest Menzarice, funkcije koje Menzarica mora sadržavati, karakteristike korisnika aplikacije, ograničenja te pretpostavke i ovisnosti. Sve ovo dio je općenitog opisa proizvoda, a poslije tog dijela detaljno ću razraditi funkcionalne i nefunkcionalne zahtjeve te priložiti skice zaslona da bi korisnici i svi oni koji čitaju ovaj dokument dobili ideju kako će Menzarica približno izgledati.
 
-# OPĆENITI OPIS
+# 2. OPĆENITI OPIS
 ## 2.1 Perspektiva proizvoda
 
 
