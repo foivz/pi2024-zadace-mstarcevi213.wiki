@@ -1,0 +1,6 @@
+# Specifikacija softverskih zahtjeva za sustav za praćenje narudžbi u studentskom restoranu
+# 1. UVOD
+## 1.1. Svrha
+SRS dokument ima svrhu definiranja specifičnih zahtjeva i funkcionalnosti koje bi softversko rješenje trebalo ispuniti. Ovaj dokument je namijenjen svim sudionicima u procesu razvoja softvera uključujući programere, dizajnere i testere softvera. Također dokument služi krajnjim korisnicima to jest studentima i zaposlenicima studentskog restorana kako bi mogli vidjeti koliko će se softversko rješenje uskladiti s njihovim očekivanjima.
+## 1.2. Opseg
+Problemska domena kojom se rješenje bavi jest poboljšanje usluge i zadovoljstva korisnika studentske menze u Varaždinu putem informacijskog sustava. Softversko rješenje koristit će se u kontekstu studentske prehrane, omogućujući studentima lakši pristup hrani putem mobilne aplikacije, recenziranje obroka, a-la-carte narudžbe te nagrađivanje korisnika bodovima odnosno kuponima. Ovo je potpuno novo softversko rješenje nazvano "Menzarica" i njezina inicijalna verzija 1.0. Menzarica će omogućiti korisnicima praćenje statusa narudžbi te zaposlenicima praćenje popularnosti jela i izvještavanje o brzini pripreme kako bi se moglo identificirati koja jela stvaraju gužvu i jel potrebno ta jela prilagoditi ili maknuti s ponude. 
