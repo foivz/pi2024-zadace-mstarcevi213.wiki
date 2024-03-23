@@ -35,3 +35,10 @@ U ostatku dokumenta govorit ću nešto više o perspektivi samog proizvoda to je
 # 2. OPĆENITI OPIS
 ## 2.1 Perspektiva proizvoda
 Kao softversko rješenje, Menzarica je dio SCVZ jer su tamo već postojeći sustavi za upravljanje studentskim identitetima i podacima pravno regulirani. Naravno postojala bi određena autonomija Menzarice u smislu da je to jedna od sekundarnih funkcija SCVZ-a jer prioritet za ovakvo softversko rješenje nije isti kao primjerice prijava za studentski dom. Također Menzarica mora koristiti i vanjske sustave kao što su baze podataka koje bi služile za pohranu podataka o korisnicima, narudžbama, recenzijama i bodovima. Za komunikaciju s vanjskim sustavima ili uređajima, Menzarica može koristiti komunikacijske protokole poput HTTP i HTTPS. Da bi se sakupljeni bodovi odnosno kuponi mogli skenirati potrebno je sučelje za komunikaciju s vanjskim uređajima koji su dio studentskog restorana, a komunikacija bi se odvijala uz pomoć NFC tehnologije.
+
+## 2.2 Funkcije proizvoda
+Glavne funkcije Menzarice su recenzija obroka, a-la-carte narudžbe, mogućnost praćenja statusa narudžbe, nagrađivanje korisnika, evidentiranje narudžbi za zaposlenike i izvještavanje zaposlenika. Za recenziju obroka korisnici će imati mogućnost recenziranja obroka nakon konzumacije na način da ocjene okus i količinu hrane te mogućnost pisanja opcionalnog komentara. A-la-carte narudžbe će omogućiti korisnicima naručivanje pojedinačnih jela putem aplikacije umjesto naručivanja na blagajni u menzi. Naravno kako bi mogućnost takvog naručivanja funkcionirala mora postojati mogućnost praćenja statusa narudžbe tako što piše približno vrijeme kad bi narudžba trebala biti spremna. Nadalje, korisnici će imati priliku biti nagrađeni na način da dobivaju određene bodove u slučaju kada su stvorili recenziju za neko jelo. Zaposlenicima će biti omogućen unos narudžbi na blagajni te generiranje nekakvog broja ili riječi kako bi mogli lako povezati narudžbu sa studentom. Naposlijetku Menzarica će omogućiti izvještavanje zaposlenika o brzini pripreme i o popularnosti jela.
+
+## 2.3. Karakteristike korisnika
+ 
+
