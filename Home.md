@@ -15,19 +15,23 @@ Zaposlenici menze moći će definirati katalog svih dostupnih jela. Za svaki dan
 Menzarica neće omogućiti individualno naručivanje stavki iz menija. Očekuje se da će Menzarica donijeti brojne dobrobiti, uključujući poboljšanje zadovoljstva korisnika, učinkovitiju upravu menze i smanjenja vremena čekanja narudžbi.
 
 ## 1.3. Definicije, akronimi i skraćenice
-* SRS(Software Requirements Specification) - Dokument koji definira zahtjeve softverskog sustava.
-* SCVZ(Studentski centar Varaždin) - Organizacija koja upravlja studentskom menzom u Varaždinu.
+* SRS (Software Requirements Specification) - Dokument koji definira zahtjeve softverskog sustava.
+* SCVZ (Studentski centar Varaždin) - Organizacija koja brine o prehrani, zapošljavanju i stanovanju studenata specifična za grad Varaždin
 * A-la-carte - Izbor jela prema jelovniku.
+* Baza podataka - Organizirana zbirka logički povezanih, pretražljivih i međusobno ovisnih podataka (informacija), pohranjena u nekom od računalno čitljivih medija.
+* NFC (Near Field Communication) - U prijevodu bežična tehnologija prijenosa podataka na male udaljenosti. Koristi se za prijenos podataka između dva uređaja. Podaci mogu biti fotografije, video zapisi, dokumenti ili čak plaćanje usluga i proizvoda. 
 
 ## 1.4. Reference
 
 https://elf.foi.hr/pluginfile.php/201855/mod_resource/content/11/Zadatak%20-%20SCVZ.pdf
+***
 https://rjecnik.sjedi5.com/sto-je-i-sto-znaci/strana-rijec/a-la-kart/?cn-reloaded=1
+***
+https://www.scvz.unizg.hr
 
 ## 1.5. Struktura dokumenta
 U ostatku dokumenta govorit ću nešto više o perspektivi samog proizvoda to jest Menzarice, funkcije koje Menzarica mora sadržavati, karakteristike korisnika aplikacije, ograničenja te pretpostavke i ovisnosti. Sve ovo dio je općenitog opisa proizvoda, a poslije tog dijela detaljno ću razraditi funkcionalne i nefunkcionalne zahtjeve te priložiti skice zaslona da bi korisnici i svi oni koji čitaju ovaj dokument dobili ideju kako će Menzarica približno izgledati.
 
 # 2. OPĆENITI OPIS
 ## 2.1 Perspektiva proizvoda
-
-
+Kao softversko rješenje, Menzarica je dio SCVZ jer su tamo već postojeći sustavi za upravljanje studentskim identitetima i podacima pravno regulirani. Naravno postojala bi određena autonomija Menzarice u smislu da je to jedna od sekundarnih funkcija SCVZ-a jer prioritet za ovakvo softversko rješenje nije isti kao primjerice prijava za studentski dom. Također Menzarica mora koristiti i vanjske sustave kao što su baze podataka koje bi služile za pohranu podataka o korisnicima, narudžbama, recenzijama i bodovima. Za komunikaciju s vanjskim sustavima ili uređajima, Menzarica može koristiti komunikacijske protokole poput HTTP i HTTPS. Da bi se sakupljeni bodovi odnosno kuponi mogli skenirati potrebno je sučelje za komunikaciju s vanjskim uređajima koji su dio studentskog restorana, a komunikacija bi se odvijala uz pomoć NFC tehnologije.
