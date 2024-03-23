@@ -13,3 +13,20 @@ Zaposlenici menze moći će definirati katalog svih dostupnih jela. Za svaki dan
 ![nuzne stavke menija](https://github.com/foivz/pi2024-zadace-mstarcevi213/assets/162261986/1941cb19-4018-4e84-b09d-19ff4fdded2e)
 
 Menzarica neće omogućiti individualno naručivanje stavki iz menija. Očekuje se da će Menzarica donijeti brojne dobrobiti, uključujući poboljšanje zadovoljstva korisnika, učinkovitiju upravu menze i smanjenja vremena čekanja narudžbi.
+
+## 1.3. Definicije, akronimi i skraćenice
+* SRS(Software Requirements Specification) - Dokument koji definira zahtjeve softverskog sustava.
+* SCVZ(Studentski centar Varaždin) - Organizacija koja upravlja studentskom menzom u Varaždinu.
+* A-la-carte - Izbor jela prema jelovniku.
+
+## 1.4. Reference
+https://elf.foi.hr/pluginfile.php/201855/mod_resource/content/11/Zadatak%20-%20SCVZ.pdf
+https://rjecnik.sjedi5.com/sto-je-i-sto-znaci/strana-rijec/a-la-kart/?cn-reloaded=1
+
+## 1.5. Struktura dokumenta
+U ostatku dokumenta govorit ću nešto više o perspektivi samog proizvoda to jest Menzarice, funkcije koje Menzarica mora sadržavati, karakteristike korisnika te aplikacije, ograničenja te pretpostavke i ovisnosti. Sve ovo nabrojano je dio općenitog opisa proizvoda, a poslije tog dijela detaljno ću razraditi funkcionalne i nefunkcionalne zahtjeve te priložiti skice zaslona da bi korisnici i svi oni koji čitaju ovaj dokument dobili ideju kako će Menzarica približno izgledati.
+
+# OPĆENITI OPIS
+## 2.1 Perspektiva proizvoda
+
+
