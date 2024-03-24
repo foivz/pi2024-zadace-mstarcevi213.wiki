@@ -165,3 +165,8 @@ U nadolazećim verzijama planirana je realizacija ostalih zahtjeva:
 
 ## 4.4. Sigurnost i privatnost
 * NFZ-6 - Sustav će upotrebljavati podatke o studentima u skladu sa odredbama GDPR-a.
+
+## 4.5. Ostalo
+Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
+
+# 5. SKICE ZASLONA
