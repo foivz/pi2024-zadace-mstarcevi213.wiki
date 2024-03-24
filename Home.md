@@ -23,7 +23,8 @@ Menzarica neće omogućiti individualno naručivanje stavki iz menija. Očekuje 
 * NFC (Near Field Communication) - U prijevodu bežična tehnologija prijenosa podataka na male udaljenosti. Koristi se za prijenos podataka između dva uređaja. Podaci mogu biti fotografije, video zapisi, dokumenti ili čak plaćanje usluga i proizvoda. 
 
 ## 1.4. Reference
-
+https://ieeexplore.ieee.org/document/720574
+***
 https://elf.foi.hr/pluginfile.php/201855/mod_resource/content/11/Zadatak%20-%20SCVZ.pdf
 ***
 https://rjecnik.sjedi5.com/sto-je-i-sto-znaci/strana-rijec/a-la-kart/?cn-reloaded=1
@@ -63,45 +64,45 @@ Treba naglasiti potrebu za osiguravanjem pristupačnosti Menzarice za osobe s in
 |Identifikator|FZ-01
 |-|-|
 |**Zahtjev**|Sustav će omogućiti korisniku pregled dostupnih obroka u menzi.
-|**Obrazloženje**|Korisnicima treba omogućiti uvid u ponudu hrane kako bi mogli odabrati obrok. Prikazivat će se samo oni obroci koji su taj dan ili u to vrijeme dostupni.
+|**Obrazloženje**|Korisnicima odnosno studentima treba omogućiti uvid u ponudu hrane kako bi mogli odabrati obrok koji žele. Prikazivat će se samo oni obroci koji su taj dan ili u to vrijeme dostupni.
 |**Način provjere**|Korisnik može uspješno vidjeti popis dostupnih obroka na ekranu aplikacije.
-|**Prioritet [1-5]**|1
+|**Prioritet [1-5]**|2
 |**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
 
 ## 3.2. Drugi zahtjev
 |Identifikator|FZ-02
 |-|-|
-|**Zahtjev**|
-|**Obrazloženje**|
-|**Način provjere**|
-|**Prioritet [1-5]**|
+|**Zahtjev**| Sustav će omogućiti pristup samo registriranim korisnicima.
+|**Obrazloženje**| Menzarica mora ograničiti svoje funcionalnosti samo korisnicima koji su autentificirani i potvrđeni studenti ili djelatnici menze.
+|**Način provjere**| Unosom točnih korisničkih podataka korisnici će moći pristupiti funkcionalnostima Menzarice.
+|**Prioritet [1-5]**| 1
 |**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
 
 ## 3.3. Treći zahtjev
 |Identifikator|FZ-03
 |-|-|
-|**Zahtjev**|
-|**Obrazloženje**|
-|**Način provjere**|
-|**Prioritet [1-5]**|
+|**Zahtjev**| Sustav će omogućiti korisniku recenziranje obroka nakon konzumacije.
+|**Obrazloženje**| Korisnicima odnosno studentima je važno da mogu izraziti svoje mišljenje o kvaliteti obroka radi poboljšanja usluge menze. Recenziranje je moguće samo onda kad je narudžba potvrđena.
+|**Način provjere**| Nakon izvršene narudžbe korisnik odnosno student može dodati recenziju obroka i ocijeniti ga.
+|**Prioritet [1-5]**| 2
 |**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
 
 ## 3.4. Četvrti zahtjev
 |Identifikator|FZ-04
 |-|-|
-|**Zahtjev**|
-|**Obrazloženje**|
-|**Način provjere**|
-|**Prioritet [1-5]**|
+|**Zahtjev**| Sustav će omogućiti korisniku praćenje statusa narudžbe.
+|**Obrazloženje**| Studentima je važno da mogu pratiti tijek svoje narudžbe zbog informiranosti, a i kako bi se mogli vremenski orijentirati u slučaju da nisu blizu menze.
+|**Način provjere**| Korisnik može vidjeti status svoje narudžbe i eventualne promjene iste.
+|**Prioritet [1-5]**| 2
 |**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
 
 ## 3.5. Peti zahtjev
 |Identifikator|FZ-05
 |-|-|
-|**Zahtjev**|
-|**Obrazloženje**|
-|**Način provjere**|
-|**Prioritet [1-5]**|
+|**Zahtjev**| Sustav će omogućiti zaposlenicima unos narudžbi na blagajni menze.
+|**Obrazloženje**| Zaposlenici će moći unijeti narudžbe na blagajni tako što sa određenim uređajem očitaju kod putem NFC tehnologije. To će rezultirati učinkovitijem upravljanju narudžbama i smanjenju vremena čekanja na blagajni jer neće biti potreban ručni unos.
+|**Način provjere**| Zaposlenik može uspješno unijeti i skenirati kod narudžbe.
+|**Prioritet [1-5]**| 1
 |**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
 
 ## 3.6. Šesti zahtjev
