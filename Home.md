@@ -132,8 +132,36 @@ Treba naglasiti potrebu za osiguravanjem pristupačnosti Menzarice za osobe s in
 
 |Identifikator|FZ-08
 |-|-|
-|**Zahtjev**| Sustav će omogućiti izvještavanje statistike zaposlenicima
+|**Zahtjev**| Sustav će omogućiti izvještavanje statistike zaposlenicima.
 |**Obrazloženje**| Zaposlenici će u Menzarici moći vidjeti koja su najpopularnija odnosno najbolje ocijenjena jela, te koja jela stvaraju gužvu kod a-la-carte narudžbi kako bi se takva jela mogla maknuti iz ponude.
 |**Način provjere**| Nakon unosa ispravnih korisničkih podataka, zaposlenici odnosno kuhari će moći vidjeti relevantu statistiku o jelima.
 |**Prioritet [1-5]**| 3
 |**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
+
+## 3.1. Dinamika realizacije zahtjeva
+U inicijalnoj verziji sustava biti će realizirani svi prioritetni zahtjevi što uključuje:
+* FZ-01 - Sustav će omogućiti korisniku pregled dostupnih obroka u menzi.
+* FZ-02 - Sustav će omogućiti pristup samo registriranim korisnicima.
+* FZ-03 - Sustav će omogućiti korisniku recenziranje obroka nakon konzumacije.
+* FZ-04 - Sustav će omogućiti korisniku praćenje statusa narudžbe.
+* FZ-05 - Sustav će omogućiti zaposlenicima unos narudžbi na blagajni menze.
+* FZ-06 - Sustav će omogućiti studentima kreiranje a-la-carte narudžbi.
+***
+U nadolazećim verzijama planirana je realizacija ostalih zahtjeva:
+* FZ-07 - Sustav će omogućiti nagrađivanje studenata bodovima i kuponima.
+* FZ-08 - Sustav će omogućiti izvještavanje statistike zaposlenicima.
+
+# 4. NEFUNKCIONALNI ZAHTJEVI
+## 4.1. Izgled softvera
+* NFZ-1 – Sustav će pratiti korporativan stil grafičkog sučelja
+* NFZ-2 - Sustav će koristiti smirujuće boje grafičkog sučelja kao što su plava i zelena
+
+## 4.2 Performanse softvera
+* NFZ-3 - Sustav treba imati brz odaziv prilikom obrade narudžbi.
+* NFZ-4 - Sustav će biti dostupan 24 sata na dan 365 dana u godini.
+
+## 4.3. Upotrebljivost softvera
+* NFZ-5 - Sustav treba biti intuitivan i jednostavan za korištenje.
+
+## 4.4. Sigurnost i privatnost
+* NFZ-6 - Sustav će upotrebljavati podatke o studentima u skladu sa odredbama GDPR-a.
