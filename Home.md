@@ -100,6 +100,8 @@ Treba naglasiti potrebu za osiguravanjem pristupačnosti Menzarice za osobe s in
 |**Prioritet [1-5]**| 2
 |**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
 
+![fz-03](https://github.com/foivz/pi2024-zadace-mstarcevi213/assets/162261986/b5ec9fbf-1f4d-42b3-bcf3-6f96fd07e3da)
+
 
 |Identifikator|FZ-04
 |-|-|
