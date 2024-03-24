@@ -36,7 +36,10 @@ https://www.mobis.hr/blog/savjeti/sto-nfc-mobitelu-i-kako-se-koristi-182/
 https://issp.srce.hr
 
 ## 1.5. Struktura dokumenta
-U ostatku dokumenta govorit ću nešto više o perspektivi samog proizvoda to jest Menzarice, funkcije koje Menzarica mora sadržavati, karakteristike korisnika aplikacije, ograničenja te pretpostavke i ovisnosti. Sve ovo dio je općenitog opisa proizvoda, a poslije tog dijela detaljno ću razraditi funkcionalne i nefunkcionalne zahtjeve te priložiti skice zaslona da bi korisnici i svi oni koji čitaju ovaj dokument dobili ideju kako će Menzarica približno izgledati.
+* U poglavlju 2 Menzaricu stavljam u kontekst i opisujem interakciju s korisnicima ali i drugim sustavima, softverskim rješenjima, hardverom, i komunikacijskim tehnologijama. Nadalje ću sažeto opisati osnovne funkcije koje će Evaluation Manager izvršavati, karakteristike korisnika koji će koristiti softver, te ograničenja koja mogu utjecati na sam razvoj softverskog rješenja.
+* U poglavlju 3 definiram funkcionalne zahtjeve za Menzaricu na onoj razini detalja koja je dovoljna dizajnerima i programerima da započnu sa osmišljavanjem i implementacijom rješenja, te testerima da osmisle testne slučajeve.
+* U poglavlju 4 definiram nefunkcionalne zahtjeve za Menzaricu koje dizajneri i programeri trebaju uzeti u obzir prilikom osmišljavanja arhitekture, odabira implementacijskih tehnologija i pristupa.
+* U poglavlju 5 vizualno ću predočiti Menzaricu tako što ću prikazati skice grafičkog korisničkog sučelja.
 
 # 2. OPĆENITI OPIS
 ## 2.1 Perspektiva proizvoda
