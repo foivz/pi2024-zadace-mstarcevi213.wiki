@@ -17,6 +17,7 @@ Menzarica neće omogućiti individualno naručivanje stavki iz menija. Očekuje 
 ## 1.3. Definicije, akronimi i skraćenice
 * SRS (Software Requirements Specification) - Dokument koji definira zahtjeve softverskog sustava.
 * SCVZ (Studentski centar Varaždin) - Organizacija koja brine o prehrani, zapošljavanju i stanovanju studenata specifična za grad Varaždin
+* ISSP (Informacijski sustav studentskih prava) - Služi za evidentiranje i praćenje prava studenata u skladu s važećim propisima i aktima Ministarstva znanosti obrazovanja i sporta te visokih učilišta na kojima studenti studiraju.
 * A-la-carte - Izbor jela prema jelovniku.
 * Baza podataka - Organizirana zbirka logički povezanih, pretražljivih i međusobno ovisnih podataka (informacija), pohranjena u nekom od računalno čitljivih medija.
 * NFC (Near Field Communication) - U prijevodu bežična tehnologija prijenosa podataka na male udaljenosti. Koristi se za prijenos podataka između dva uređaja. Podaci mogu biti fotografije, video zapisi, dokumenti ili čak plaćanje usluga i proizvoda. 
@@ -38,7 +39,7 @@ U ostatku dokumenta govorit ću nešto više o perspektivi samog proizvoda to je
 
 # 2. OPĆENITI OPIS
 ## 2.1 Perspektiva proizvoda
-Kao softversko rješenje, Menzarica je dio SCVZ jer su tamo već postojeći sustavi za upravljanje studentskim identitetima i podacima pravno regulirani. Naravno postojala bi određena autonomija Menzarice u smislu da je to jedna od sekundarnih funkcija SCVZ-a jer prioritet za ovakvo softversko rješenje nije isti kao primjerice prijava za studentski dom. Također Menzarica mora koristiti i vanjske sustave kao što su baze podataka koje bi služile za pohranu podataka o korisnicima, narudžbama, recenzijama i bodovima. Za komunikaciju s vanjskim sustavima ili uređajima, Menzarica može koristiti komunikacijske protokole poput HTTP i HTTPS. Da bi se sakupljeni bodovi odnosno kuponi mogli skenirati potrebno je sučelje za komunikaciju s vanjskim uređajima koji su dio studentskog restorana, a komunikacija bi se odvijala uz pomoć NFC tehnologije.
+Kao softversko rješenje, Menzarica je dio SCVZ i ISSP jer su tamo već postojeći sustavi za upravljanje studentskim identitetima i podacima pravno regulirani. Naravno postojala bi određena autonomija Menzarice u smislu da je to jedna od sekundarnih funkcija SCVZ-a jer prioritet za ovakvo softversko rješenje nije isti kao primjerice prijava za studentski dom. Također Menzarica mora koristiti i vanjske sustave kao što su baze podataka koje bi služile za pohranu podataka o korisnicima, narudžbama, recenzijama i bodovima. Za komunikaciju s vanjskim sustavima ili uređajima, Menzarica može koristiti komunikacijske protokole poput HTTP i HTTPS. Da bi se sakupljeni bodovi odnosno kuponi mogli skenirati potrebno je sučelje za komunikaciju s vanjskim uređajima koji su dio studentskog restorana, a komunikacija bi se odvijala uz pomoć NFC tehnologije.
 
 ## 2.2 Funkcije proizvoda
 Glavne funkcije Menzarice su recenzija obroka, a-la-carte narudžbe, mogućnost praćenja statusa narudžbe, nagrađivanje korisnika, evidentiranje narudžbi za zaposlenike i izvještavanje zaposlenika. Za recenziju obroka korisnici će imati mogućnost recenziranja obroka nakon konzumacije na način da ocjene okus i količinu hrane te mogućnost pisanja opcionalnog komentara. A-la-carte narudžbe će omogućiti korisnicima naručivanje pojedinačnih jela putem aplikacije umjesto naručivanja na blagajni u menzi. Naravno kako bi mogućnost takvog naručivanja funkcionirala mora postojati mogućnost praćenja statusa narudžbe tako što piše približno vrijeme kad bi narudžba trebala biti spremna. Nadalje, korisnici će imati priliku biti nagrađeni na način da dobivaju određene bodove u slučaju kada su stvorili recenziju za neko jelo. Zaposlenicima će biti omogućen unos narudžbi na blagajni te generiranje nekakvog broja ili riječi kako bi mogli lako povezati narudžbu sa studentom. Naposlijetku Menzarica će omogućiti izvještavanje zaposlenika o brzini pripreme i o popularnosti jela.
@@ -55,8 +56,8 @@ Postoje razni aspekti kojima treba dati pažnju tijekom razvoja Menzarice kako b
 Pretpostavke i otvorena pitanja važno je pratiti tijekom razvoja softverskog rješenja kako bi se pravovremeno reagiralo na eventualne promjene i osigurala uspješna implementacija sustava. Ako primjerice dođe do promjena u zakonskoj regulativi, poput novih zahtjeva GDPR-a ili fiskalizacije, moguće je da će biti potrebno prilagoditi Menzaricu kako bi se osigurala usklađenost s novim propisima. Promjene u tehnološkom okruženju, poput novih verzija operacijskih sustava ili web preglednika, mogu zahtijevati prilagodbe u softverskom rješenju radi očuvanja kompatibilnosti i performansi.
 
 ## 2.6. Ostalo
-Treba naglasiti potrebu za osiguravanjem pristupačnosti Menzarice za osobe s invaliditetom, uključujući prilagodbe za slabovidne, gluhe ili motorički ograničene korisnike. Također u slučaju za povećanim brojem korisnika potrebno je osigurati mogućnost prilagodbe Menzarice rastućim potrebama i broju korisnika te podrška za skaliranje infrastrukture.
+Treba naglasiti potrebu za osiguravanjem pristupačnosti Menzarice za osobe s invaliditetom, uključujući prilagodbe za slabovidne, gluhe ili motorički ograničene korisnike. Također u slučaju za povećanim brojem korisnika potrebno je osigurati mogućnost prilagodbe Menzarice rastućim potrebama korisnika te podrška za skaliranje infrastrukture.
 
-3. FUNKCIONALNI ZAHTJEVI
+# 3. FUNKCIONALNI ZAHTJEVI
 
 
