@@ -60,4 +60,11 @@ Treba naglasiti potrebu za osiguravanjem pristupačnosti Menzarice za osobe s in
 
 # 3. FUNKCIONALNI ZAHTJEVI
 
+|Identifikator|FZ-01
+|-|-|
+|Zahtjev|Sustav će omogućiti korisniku pregled dostupnih obroka u menzi.
+|Obrazloženje|Korisnicima treba omogućiti uvid u ponudu hrane kako bi mogli odabrati obrok.
+|Način provjere|Korisnik može uspješno vidjeti popis dostupnih obroka na ekranu aplikacije.
+|Prioritet [1-5]|1
+|Izvor/Porijeklo|Zadatak- korisnički zahtjevi
 
