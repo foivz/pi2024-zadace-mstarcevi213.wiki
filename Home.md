@@ -59,7 +59,7 @@ Pretpostavke i otvorena pitanja važno je pratiti tijekom razvoja softverskog rj
 Treba naglasiti potrebu za osiguravanjem pristupačnosti Menzarice za osobe s invaliditetom, uključujući prilagodbe za slabovidne, gluhe ili motorički ograničene korisnike. Također u slučaju za povećanim brojem korisnika potrebno je osigurati mogućnost prilagodbe Menzarice rastućim potrebama korisnika te podrška za skaliranje infrastrukture.
 
 # 3. FUNKCIONALNI ZAHTJEVI
-## Prvi zahtjev
+## 3.1. Prvi zahtjev
 |Identifikator|FZ-01
 |-|-|
 |**Zahtjev**|Sustav će omogućiti korisniku pregled dostupnih obroka u menzi.
@@ -68,7 +68,7 @@ Treba naglasiti potrebu za osiguravanjem pristupačnosti Menzarice za osobe s in
 |**Prioritet [1-5]**|1
 |**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
 
-## Drugi zahtjev
+## 3.2. Drugi zahtjev
 |Identifikator|FZ-02
 |-|-|
 |**Zahtjev**|
@@ -77,7 +77,7 @@ Treba naglasiti potrebu za osiguravanjem pristupačnosti Menzarice za osobe s in
 |**Prioritet [1-5]**|
 |**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
 
-## Treći zahtjev
+## 3.3. Treći zahtjev
 |Identifikator|FZ-03
 |-|-|
 |**Zahtjev**|
@@ -86,7 +86,7 @@ Treba naglasiti potrebu za osiguravanjem pristupačnosti Menzarice za osobe s in
 |**Prioritet [1-5]**|
 |**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
 
-## Četvrti zahtjev
+## 3.4. Četvrti zahtjev
 |Identifikator|FZ-04
 |-|-|
 |**Zahtjev**|
@@ -95,7 +95,7 @@ Treba naglasiti potrebu za osiguravanjem pristupačnosti Menzarice za osobe s in
 |**Prioritet [1-5]**|
 |**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
 
-## Peti zahtjev
+## 3.5. Peti zahtjev
 |Identifikator|FZ-05
 |-|-|
 |**Zahtjev**|
@@ -104,7 +104,7 @@ Treba naglasiti potrebu za osiguravanjem pristupačnosti Menzarice za osobe s in
 |**Prioritet [1-5]**|
 |**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
 
-## Šesti zahtjev
+## 3.6. Šesti zahtjev
 |Identifikator|FZ-06
 |-|-|
 |**Zahtjev**|
@@ -113,7 +113,7 @@ Treba naglasiti potrebu za osiguravanjem pristupačnosti Menzarice za osobe s in
 |**Prioritet [1-5]**|
 |**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
 
-## Sedmi zahtjev
+## 3.7. Sedmi zahtjev
 |Identifikator|FZ-07
 |-|-|
 |**Zahtjev**|
@@ -122,7 +122,7 @@ Treba naglasiti potrebu za osiguravanjem pristupačnosti Menzarice za osobe s in
 |**Prioritet [1-5]**|
 |**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
 
-## Osmi zahtjev
+## 3.8. Osmi zahtjev
 |Identifikator|FZ-08
 |-|-|
 |**Zahtjev**|
