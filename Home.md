@@ -59,12 +59,74 @@ Pretpostavke i otvorena pitanja važno je pratiti tijekom razvoja softverskog rj
 Treba naglasiti potrebu za osiguravanjem pristupačnosti Menzarice za osobe s invaliditetom, uključujući prilagodbe za slabovidne, gluhe ili motorički ograničene korisnike. Također u slučaju za povećanim brojem korisnika potrebno je osigurati mogućnost prilagodbe Menzarice rastućim potrebama korisnika te podrška za skaliranje infrastrukture.
 
 # 3. FUNKCIONALNI ZAHTJEVI
-
+## Prvi zahtjev
 |Identifikator|FZ-01
 |-|-|
-|Zahtjev|Sustav će omogućiti korisniku pregled dostupnih obroka u menzi.
-|Obrazloženje|Korisnicima treba omogućiti uvid u ponudu hrane kako bi mogli odabrati obrok.
-|Način provjere|Korisnik može uspješno vidjeti popis dostupnih obroka na ekranu aplikacije.
-|Prioritet [1-5]|1
-|Izvor/Porijeklo|Zadatak- korisnički zahtjevi
+|**Zahtjev**|Sustav će omogućiti korisniku pregled dostupnih obroka u menzi.
+|**Obrazloženje**|Korisnicima treba omogućiti uvid u ponudu hrane kako bi mogli odabrati obrok. Prikazivat će se samo oni obroci koji su taj dan ili u to vrijeme dostupni.
+|**Način provjere**|Korisnik može uspješno vidjeti popis dostupnih obroka na ekranu aplikacije.
+|**Prioritet [1-5]**|1
+|**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
 
+## Drugi zahtjev
+|Identifikator|FZ-02
+|-|-|
+|**Zahtjev**|
+|**Obrazloženje**|
+|**Način provjere**|
+|**Prioritet [1-5]**|
+|**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
+
+## Treći zahtjev
+|Identifikator|FZ-03
+|-|-|
+|**Zahtjev**|
+|**Obrazloženje**|
+|**Način provjere**|
+|**Prioritet [1-5]**|
+|**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
+
+## Četvrti zahtjev
+|Identifikator|FZ-04
+|-|-|
+|**Zahtjev**|
+|**Obrazloženje**|
+|**Način provjere**|
+|**Prioritet [1-5]**|
+|**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
+
+## Peti zahtjev
+|Identifikator|FZ-05
+|-|-|
+|**Zahtjev**|
+|**Obrazloženje**|
+|**Način provjere**|
+|**Prioritet [1-5]**|
+|**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
+
+## Šesti zahtjev
+|Identifikator|FZ-06
+|-|-|
+|**Zahtjev**|
+|**Obrazloženje**|
+|**Način provjere**|
+|**Prioritet [1-5]**|
+|**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
+
+## Sedmi zahtjev
+|Identifikator|FZ-07
+|-|-|
+|**Zahtjev**|
+|**Obrazloženje**|
+|**Način provjere**|
+|**Prioritet [1-5]**|
+|**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
+
+## Osmi zahtjev
+|Identifikator|FZ-08
+|-|-|
+|**Zahtjev**|
+|**Obrazloženje**|
+|**Način provjere**|
+|**Prioritet [1-5]**|
+|**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
