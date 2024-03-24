@@ -69,7 +69,7 @@ Treba naglasiti potrebu za osiguravanjem pristupačnosti Menzarice za osobe s in
 
 |Identifikator|FZ-01
 |-|-|
-|**Zahtjev**|Sustav će omogućiti korisniku pregled dostupnih obroka u menzi.
+|**Zahtjev**|Sustav će omogućiti pregled dostupnih obroka u menzi.
 |**Obrazloženje**|Korisnicima odnosno studentima treba omogućiti uvid u ponudu hrane kako bi mogli odabrati obrok koji žele. Prikazivat će se samo oni obroci koji su taj dan ili u to vrijeme dostupni.
 |**Način provjere**|Korisnik može uspješno vidjeti popis dostupnih obroka na ekranu aplikacije.
 |**Prioritet [1-5]**|2
@@ -87,7 +87,7 @@ Treba naglasiti potrebu za osiguravanjem pristupačnosti Menzarice za osobe s in
 
 |Identifikator|FZ-03
 |-|-|
-|**Zahtjev**| Sustav će omogućiti korisniku recenziranje obroka nakon konzumacije.
+|**Zahtjev**| Sustav će omogućiti recenziranje obroka nakon konzumacije.
 |**Obrazloženje**| Korisnicima odnosno studentima je važno da mogu izraziti svoje mišljenje o kvaliteti obroka radi poboljšanja usluge menze na način da ocjene okus i količinu hrane te da imaju mogućnost pisanja opcionalnog komentara. Recenziranje je moguće samo onda kad je narudžba potvrđena.
 |**Način provjere**| Nakon izvršene narudžbe korisnik odnosno student može dodati recenziju obroka i ocijeniti ga.
 |**Prioritet [1-5]**| 2
@@ -96,7 +96,7 @@ Treba naglasiti potrebu za osiguravanjem pristupačnosti Menzarice za osobe s in
 
 |Identifikator|FZ-04
 |-|-|
-|**Zahtjev**| Sustav će omogućiti korisniku praćenje statusa narudžbe.
+|**Zahtjev**| Sustav će omogućiti praćenje statusa narudžbe.
 |**Obrazloženje**| Studentima je važno da mogu pratiti tijek svoje narudžbe zbog informiranosti, a i kako bi se mogli vremenski orijentirati u slučaju da nisu blizu menze.
 |**Način provjere**| Korisnik može vidjeti status svoje narudžbe i eventualne promjene iste.
 |**Prioritet [1-5]**| 2
@@ -105,7 +105,7 @@ Treba naglasiti potrebu za osiguravanjem pristupačnosti Menzarice za osobe s in
 
 |Identifikator|FZ-05
 |-|-|
-|**Zahtjev**| Sustav će omogućiti zaposlenicima unos narudžbi na blagajni menze.
+|**Zahtjev**| Sustav će omogućiti unos narudžbi na blagajni menze.
 |**Obrazloženje**| Zaposlenici će moći unijeti narudžbe na blagajni tako što sa uređajem očitaju kod putem NFC tehnologije. To će rezultirati učinkovitijem upravljanju narudžbama i smanjenju vremena čekanja na blagajni jer neće biti potreban ručni unos.
 |**Način provjere**| Zaposlenik može uspješno unijeti i skenirati kod narudžbe.
 |**Prioritet [1-5]**| 1
@@ -114,8 +114,8 @@ Treba naglasiti potrebu za osiguravanjem pristupačnosti Menzarice za osobe s in
 
 |Identifikator|FZ-06
 |-|-|
-|**Zahtjev**| Sustav će omogućiti studentima kreiranje a-la-carte narudžbi.
-|**Obrazloženje**| A-la-carte narudžbe će omogućiti korisnicima naručivanje pojedinačnih jela putem aplikacije umjesto naručivanja na blagajni u menzi. Naravno kako bi mogućnost takvog naručivanja funkcionirala mora postojati mogućnost praćenja statusa narudžbe o kojoj je nešto više rečeno u FZ-04.
+|**Zahtjev**| Sustav će omogućiti kreiranje a-la-carte narudžbi.
+|**Obrazloženje**| A-la-carte narudžbe će omogućiti korisnicima odnosno studentima naručivanje pojedinačnih jela putem aplikacije umjesto naručivanja na blagajni u menzi. Naravno kako bi mogućnost takvog naručivanja funkcionirala mora postojati mogućnost praćenja statusa narudžbe o kojoj je nešto više rečeno u FZ-04.
 |**Način provjere**| Studenti će imati opciju a-la-carte narudžbi nakon prijave u sustav.
 |**Prioritet [1-5]**| 2
 |**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
@@ -140,12 +140,12 @@ Treba naglasiti potrebu za osiguravanjem pristupačnosti Menzarice za osobe s in
 
 ## 3.1. Dinamika realizacije zahtjeva
 U inicijalnoj verziji sustava biti će realizirani svi prioritetni zahtjevi što uključuje:
-* FZ-01 - Sustav će omogućiti korisniku pregled dostupnih obroka u menzi.
+* FZ-01 - Sustav će omogućiti pregled dostupnih obroka u menzi.
 * FZ-02 - Sustav će omogućiti pristup samo registriranim korisnicima.
-* FZ-03 - Sustav će omogućiti korisniku recenziranje obroka nakon konzumacije.
-* FZ-04 - Sustav će omogućiti korisniku praćenje statusa narudžbe.
-* FZ-05 - Sustav će omogućiti zaposlenicima unos narudžbi na blagajni menze.
-* FZ-06 - Sustav će omogućiti studentima kreiranje a-la-carte narudžbi.
+* FZ-03 - Sustav će omogućiti recenziranje obroka nakon konzumacije.
+* FZ-04 - Sustav će omogućiti praćenje statusa narudžbe.
+* FZ-05 - Sustav će omogućiti unos narudžbi na blagajni menze.
+* FZ-06 - Sustav će omogućiti kreiranje a-la-carte narudžbi.
 ***
 U nadolazećim verzijama planirana je realizacija ostalih zahtjeva:
 * FZ-07 - Sustav će omogućiti nagrađivanje studenata bodovima i kuponima.
