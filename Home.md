@@ -111,6 +111,8 @@ Treba naglasiti potrebu za osiguravanjem pristupačnosti Menzarice za osobe s in
 |**Prioritet [1-5]**| 2
 |**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
 
+![fz-04](https://github.com/foivz/pi2024-zadace-mstarcevi213/assets/162261986/0a9dcb31-6c9b-4811-9e55-cbb3bccd15c3)
+
 
 |Identifikator|FZ-05
 |-|-|
@@ -119,6 +121,8 @@ Treba naglasiti potrebu za osiguravanjem pristupačnosti Menzarice za osobe s in
 |**Način provjere**| Zaposlenik može uspješno unijeti i skenirati kod narudžbe.
 |**Prioritet [1-5]**| 1
 |**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
+
+![fz-05](https://github.com/foivz/pi2024-zadace-mstarcevi213/assets/162261986/14316ac9-fb96-454f-aa52-67ff477bffc2)
 
 
 |Identifikator|FZ-06
@@ -129,6 +133,7 @@ Treba naglasiti potrebu za osiguravanjem pristupačnosti Menzarice za osobe s in
 |**Prioritet [1-5]**| 2
 |**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
 
+![FZ-06](https://github.com/foivz/pi2024-zadace-mstarcevi213/assets/162261986/1fef39d6-8f16-4f10-877d-2489f31dd974)
 
 |Identifikator|FZ-07
 |-|-|
@@ -138,6 +143,8 @@ Treba naglasiti potrebu za osiguravanjem pristupačnosti Menzarice za osobe s in
 |**Prioritet [1-5]**| 4
 |**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
 
+![fz-07](https://github.com/foivz/pi2024-zadace-mstarcevi213/assets/162261986/d77acfd5-2028-4869-acdb-6c658a00da39)
+
 
 |Identifikator|FZ-08
 |-|-|
@@ -146,6 +153,8 @@ Treba naglasiti potrebu za osiguravanjem pristupačnosti Menzarice za osobe s in
 |**Način provjere**| Nakon unosa ispravnih korisničkih podataka, zaposlenici odnosno kuhari će moći vidjeti relevantu statistiku o jelima.
 |**Prioritet [1-5]**| 3
 |**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
+
+![fz-08](https://github.com/foivz/pi2024-zadace-mstarcevi213/assets/162261986/6f9a9805-da67-4d8b-b055-66cd2445a360)
 
 ## 3.1. Dinamika realizacije zahtjeva
 U inicijalnoj verziji sustava biti će realizirani svi prioritetni zahtjevi što uključuje:
