@@ -30,6 +30,8 @@ https://rjecnik.sjedi5.com/sto-je-i-sto-znaci/strana-rijec/a-la-kart/?cn-reloade
 https://www.scvz.unizg.hr
 ***
 https://www.mobis.hr/blog/savjeti/sto-nfc-mobitelu-i-kako-se-koristi-182/
+***
+https://issp.srce.hr
 
 ## 1.5. Struktura dokumenta
 U ostatku dokumenta govorit ću nešto više o perspektivi samog proizvoda to jest Menzarice, funkcije koje Menzarica mora sadržavati, karakteristike korisnika aplikacije, ograničenja te pretpostavke i ovisnosti. Sve ovo dio je općenitog opisa proizvoda, a poslije tog dijela detaljno ću razraditi funkcionalne i nefunkcionalne zahtjeve te priložiti skice zaslona da bi korisnici i svi oni koji čitaju ovaj dokument dobili ideju kako će Menzarica približno izgledati.
@@ -47,6 +49,14 @@ Glavne funkcije Menzarice su recenzija obroka, a-la-carte narudžbe, mogućnost 
 * Administratori sustava - odgovorni za održavanje i administraciju Menzarice. Administratori mogu biti interni IT stručnjaci i programeri ili vanjski pružatelji usluga. Učestalost korištenja administatora ovisit će o kvaliteti same Menzarice odnosno o potrebi njezinih ažuriranja. Naravno administratori će imati potpune administratorske ovlasti za održavanje sustava, sigurnosne postavke i konfiguraciju korisnika.
 
 ## 2.4. Ograničenja
+Postoje razni aspekti kojima treba dati pažnju tijekom razvoja Menzarice kako bi se osigurala usklađenost s propisima, optimizacija resursa, integracija s drugim sustavima, sigurnost aplikacije te pouzdanost i stabilnost rješenja. Što se tiče pravne regulative postoji potreba za usklađenosti s GDPR-om i drugim zakonima o zaštiti podataka te zahtjevi za fiskalizacijom zbog kupona s kojima će studenti plaćati. Hardverska ograničenja ne bi trebala biti problem, ali važno je da je Menzarica optimizirana za mobilne uređaje s ograničenom baterijom, prostorom i brzinom procesora. Nadalje sustav traži potrebu za integracijom s postojećim sustavima za identifikaciju studenata, upravljanje zalihama hrane ili financijsko praćenje kao što je sustav ISSP srce. Od možda i najveće važnosti je potreba za zaštitom korisničkih podataka i transakcija tijekom plaćanja korištenjem sigurnosnih protokola poput HTTPS, ali i potreba za korištenjem pouzdanih pristupa, alata i standarda u programiranju, modeliranju i testiranju Menzarice radi osiguranja njezine stabilnosti i performansi.
 
+## 2.5. Pretpostavke i ovisnosti
+Pretpostavke i otvorena pitanja važno je pratiti tijekom razvoja softverskog rješenja kako bi se pravovremeno reagiralo na eventualne promjene i osigurala uspješna implementacija sustava. Ako primjerice dođe do promjena u zakonskoj regulativi, poput novih zahtjeva GDPR-a ili fiskalizacije, moguće je da će biti potrebno prilagoditi Menzaricu kako bi se osigurala usklađenost s novim propisima. Promjene u tehnološkom okruženju, poput novih verzija operacijskih sustava ili web preglednika, mogu zahtijevati prilagodbe u softverskom rješenju radi očuvanja kompatibilnosti i performansi.
+
+## 2.6. Ostalo
+Treba naglasiti potrebu za osiguravanjem pristupačnosti Menzarice za osobe s invaliditetom, uključujući prilagodbe za slabovidne, gluhe ili motorički ograničene korisnike. Također u slučaju za povećanim brojem korisnika potrebno je osigurati mogućnost prilagodbe Menzarice rastućim potrebama i broju korisnika te podrška za skaliranje infrastrukture.
+
+3. FUNKCIONALNI ZAHTJEVI
 
 
