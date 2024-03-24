@@ -43,7 +43,14 @@ U ostatku dokumenta govorit ću nešto više o perspektivi samog proizvoda to je
 Kao softversko rješenje, Menzarica je dio SCVZ i ISSP jer su tamo već postojeći sustavi za upravljanje studentskim identitetima i podacima pravno regulirani. Naravno postojala bi određena autonomija Menzarice u smislu da je to jedna od sekundarnih funkcija SCVZ-a jer prioritet za ovakvo softversko rješenje nije isti kao primjerice prijava za studentski dom. Također Menzarica mora koristiti i vanjske sustave kao što su baze podataka koje bi služile za pohranu podataka o korisnicima, narudžbama, recenzijama i bodovima. Za komunikaciju s vanjskim sustavima ili uređajima, Menzarica može koristiti komunikacijske protokole poput HTTP i HTTPS. Da bi se sakupljeni bodovi odnosno kuponi mogli skenirati potrebno je sučelje za komunikaciju s vanjskim uređajima koji su dio studentskog restorana, a komunikacija bi se odvijala uz pomoć NFC tehnologije.
 
 ## 2.2 Funkcije proizvoda
-Glavne funkcije Menzarice su recenzija obroka, a-la-carte narudžbe, mogućnost praćenja statusa narudžbe, nagrađivanje korisnika, evidentiranje narudžbi za zaposlenike i izvještavanje zaposlenika. Za recenziju obroka korisnici će imati mogućnost recenziranja obroka nakon konzumacije na način da ocjene okus i količinu hrane te mogućnost pisanja opcionalnog komentara. A-la-carte narudžbe će omogućiti korisnicima naručivanje pojedinačnih jela putem aplikacije umjesto naručivanja na blagajni u menzi. Naravno kako bi mogućnost takvog naručivanja funkcionirala mora postojati mogućnost praćenja statusa narudžbe tako što piše približno vrijeme kad bi narudžba trebala biti spremna. Nadalje, korisnici će imati priliku biti nagrađeni na način da dobivaju određene bodove u slučaju kada su stvorili recenziju za neko jelo. Zaposlenicima će biti omogućen unos narudžbi na blagajni te generiranje nekakvog broja ili riječi kako bi mogli lako povezati narudžbu sa studentom. Naposlijetku Menzarica će omogućiti izvještavanje zaposlenika o brzini pripreme i o popularnosti jela.
+Budući korisnici softverskog rješenja Menzarica očekuju od softvera sljedeće mogućnosti:
+*recenzija obroka 
+*a-la-carte narudžbe
+*mogućnost praćenja statusa narudžbe
+*nagrađivanje korisnika
+*evidentiranje narudžbi za zaposlenike
+*izvještavanje zaposlenika 
+ A-la-carte narudžbe će omogućiti korisnicima naručivanje pojedinačnih jela putem aplikacije umjesto naručivanja na blagajni u menzi. Naravno kako bi mogućnost takvog naručivanja funkcionirala mora postojati mogućnost praćenja statusa narudžbe tako što piše približno vrijeme kad bi narudžba trebala biti spremna. Nadalje, korisnici će imati priliku biti nagrađeni na način da dobivaju određene bodove u slučaju kada su stvorili recenziju za neko jelo. Zaposlenicima će biti omogućen unos narudžbi na blagajni te generiranje nekakvog broja ili riječi kako bi mogli lako povezati narudžbu sa studentom. Naposlijetku Menzarica će omogućiti izvještavanje zaposlenika o brzini pripreme i o popularnosti jela.
 
 ## 2.3. Karakteristike korisnika
 * Studenti - glavni korisnici sustava i imaju različite razine računalne pismenosti i iskustva s tehnologijom. Studenti se mogu razlikovati prema preferencijama hrane, učestalosti posjeta menzi i očekivanjima za aplikaciju. Što se tiče učestalosti korištenja Menzarice studenti će aplikaciju koristiti redovito, ovisno o njihovim potrebama za prehranom. Studenti će isključivo imati pristup funkcijama kao što su naručivanje obroka, recenziranje jela i praćenje statusa narudžbi.
@@ -60,7 +67,7 @@ Pretpostavke i otvorena pitanja važno je pratiti tijekom razvoja softverskog rj
 Treba naglasiti potrebu za osiguravanjem pristupačnosti Menzarice za osobe s invaliditetom, uključujući prilagodbe za slabovidne, gluhe ili motorički ograničene korisnike. Također u slučaju za povećanim brojem korisnika potrebno je osigurati mogućnost prilagodbe Menzarice rastućim potrebama korisnika te podrška za skaliranje infrastrukture.
 
 # 3. FUNKCIONALNI ZAHTJEVI
-## 3.1. Prvi zahtjev
+
 |Identifikator|FZ-01
 |-|-|
 |**Zahtjev**|Sustav će omogućiti korisniku pregled dostupnih obroka u menzi.
@@ -69,7 +76,7 @@ Treba naglasiti potrebu za osiguravanjem pristupačnosti Menzarice za osobe s in
 |**Prioritet [1-5]**|2
 |**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
 
-## 3.2. Drugi zahtjev
+
 |Identifikator|FZ-02
 |-|-|
 |**Zahtjev**| Sustav će omogućiti pristup samo registriranim korisnicima.
@@ -78,16 +85,16 @@ Treba naglasiti potrebu za osiguravanjem pristupačnosti Menzarice za osobe s in
 |**Prioritet [1-5]**| 1
 |**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
 
-## 3.3. Treći zahtjev
+
 |Identifikator|FZ-03
 |-|-|
 |**Zahtjev**| Sustav će omogućiti korisniku recenziranje obroka nakon konzumacije.
-|**Obrazloženje**| Korisnicima odnosno studentima je važno da mogu izraziti svoje mišljenje o kvaliteti obroka radi poboljšanja usluge menze. Recenziranje je moguće samo onda kad je narudžba potvrđena.
+|**Obrazloženje**| Korisnicima odnosno studentima je važno da mogu izraziti svoje mišljenje o kvaliteti obroka radi poboljšanja usluge menze na način da ocjene okus i količinu hrane te da imaju mogućnost pisanja opcionalnog komentara. Recenziranje je moguće samo onda kad je narudžba potvrđena.
 |**Način provjere**| Nakon izvršene narudžbe korisnik odnosno student može dodati recenziju obroka i ocijeniti ga.
 |**Prioritet [1-5]**| 2
 |**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
 
-## 3.4. Četvrti zahtjev
+
 |Identifikator|FZ-04
 |-|-|
 |**Zahtjev**| Sustav će omogućiti korisniku praćenje statusa narudžbe.
@@ -96,7 +103,7 @@ Treba naglasiti potrebu za osiguravanjem pristupačnosti Menzarice za osobe s in
 |**Prioritet [1-5]**| 2
 |**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
 
-## 3.5. Peti zahtjev
+
 |Identifikator|FZ-05
 |-|-|
 |**Zahtjev**| Sustav će omogućiti zaposlenicima unos narudžbi na blagajni menze.
@@ -105,25 +112,25 @@ Treba naglasiti potrebu za osiguravanjem pristupačnosti Menzarice za osobe s in
 |**Prioritet [1-5]**| 1
 |**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
 
-## 3.6. Šesti zahtjev
+
 |Identifikator|FZ-06
 |-|-|
-|**Zahtjev**|
-|**Obrazloženje**|
-|**Način provjere**|
-|**Prioritet [1-5]**|
+|**Zahtjev**| Sustav će omogućiti studentima kreiranje a-la-carte narudžbi.
+|**Obrazloženje**| A-la-carte narudžbe će omogućiti korisnicima naručivanje pojedinačnih jela putem aplikacije umjesto naručivanja na blagajni u menzi. Naravno kako bi mogućnost takvog naručivanja funkcionirala mora postojati mogućnost praćenja statusa narudžbe o kojoj je nešto više rečeno u FZ-04.
+|**Način provjere**| Studenti će imati opciju a-la-carte narudžbi nakon prijave u sustav.
+|**Prioritet [1-5]**| 2
 |**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
 
-## 3.7. Sedmi zahtjev
+
 |Identifikator|FZ-07
 |-|-|
-|**Zahtjev**|
-|**Obrazloženje**|
-|**Način provjere**|
-|**Prioritet [1-5]**|
+|**Zahtjev**| Sustav će omogućiti nagrađivanje studenata bodovima i kuponima
+|**Obrazloženje**| Za svaku izvršenu narudžbu student dobije određeni broj bodova koji se mogu iskoristiti za kupone. Kupon se može iskoristiti na blagajni menze uz pomoć NFC tehnologije. 
+|**Način provjere**| Vidljivi saldo bodova u aplikaciji koji se promijeni nakon korištenja kupona. 
+|**Prioritet [1-5]**| 4
 |**Izvor/Porijeklo**|Dokument Korisnički zahtjevi za sustav za praćenje narudžbi u studentskom restoranu
 
-## 3.8. Osmi zahtjev
+
 |Identifikator|FZ-08
 |-|-|
 |**Zahtjev**|
